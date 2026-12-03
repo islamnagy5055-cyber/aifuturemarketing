@@ -1,0 +1,6 @@
+{
+  "name": "AI FUTURE MARKETING",
+  "description": "وكالة تسويق رقمي وحلول ذكاء اصطناعي وتصميم وتطوير المواقع الإلكترونية — منصة متكاملة مع لوحة تحكم لإدارة الخدمات والأعمال والطلبات والمحتوى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
